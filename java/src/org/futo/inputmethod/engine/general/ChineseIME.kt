@@ -629,6 +629,10 @@ class ChineseIME(val helper: IMEHelper) : IMEInterface, SuggestionStripViewAcces
                         "stroke"
                     }
 
+                    "zhuyin" -> {
+                        "bopomofo_tw"
+                    }
+
                     null -> {
                         return@launch
                     }
